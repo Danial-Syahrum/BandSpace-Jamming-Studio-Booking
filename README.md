@@ -1,1 +1,1 @@
-An academic project for my 3rd semester subject CSC186
+An academic project for my 1st semester subject CSC126
